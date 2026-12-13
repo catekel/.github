@@ -6,7 +6,7 @@
 
 Estamos criando o Catekél para reunir famílias, amigos e turmas de escola dominical em torno de um tabuleiro. A ideia é simples: voltar às histórias da Bíblia em cada partida e aprender pela repetição, inclusive quando a resposta não vem de primeira.
 
-[Conheça o Catekél](https://catekel.com) · [Acompanhe o desenvolvimento](https://github.com/catekel/main) · [Sugira uma melhoria](https://github.com/catekel/main/issues)
+[Conheça o Catekél](https://catekel.com) · [Como contribuir](https://github.com/catekel/comunidade) · [Sugira uma melhoria](https://github.com/catekel/comunidade/issues)
 
 ## Uma jornada por sete regiões
 
@@ -24,4 +24,4 @@ Em **Atos**, por exemplo, uma pergunta para a mesa seria: *quem acompanhou Paulo
 
 Tem uma ideia de pergunta? Envie o enunciado, a resposta e a passagem bíblica que ajuda a conferi-la. Se encontrou um problema no jogo, conte em qual etapa ele apareceu e o que você esperava que acontecesse.
 
-Para contribuir com código ou acompanhar as próximas melhorias, consulte as [tarefas abertas](https://github.com/catekel/main/issues). Para falar com a equipe, escreva para [contato@catekel.com](mailto:contato@catekel.com).
+Para conversar sobre o jogo, participe das [discussões abertas](https://github.com/catekel/comunidade/issues). Para falar com a equipe, escreva para [contato@catekel.com](mailto:contato@catekel.com).
